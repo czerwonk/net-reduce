@@ -8,4 +8,4 @@ on:
 
 jobs:
   ci:
-    uses: czerwonk/rust-ci/.github/workflows/ci.yml@v1
+    uses: czerwonk/rust-ci/.github/workflows/ci.yml@v2
