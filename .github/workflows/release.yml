@@ -7,7 +7,7 @@ on:
 
 jobs:
   release:
-    uses: czerwonk/rust-ci/.github/workflows/release.yml@v1
+    uses: czerwonk/rust-ci/.github/workflows/release.yml@v2
     with:
       bin-name: net-reduce
       matrix: |
